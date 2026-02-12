@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Twitter/X Dim Theme</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <header class="header">
+      <h1>Dim Theme</h1>
+      <p class="subtitle">for Twitter/X</p>
+    </header>
+
+    <section class="section">
+      <div class="toggle-row">
+        <span class="label">Enable Theme</span>
+        <label class="toggle">
+          <input type="checkbox" id="themeToggle" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Theme Variant</h2>
+      <div class="variant-options">
+        <label class="variant-option">
+          <input type="radio" name="variant" value="dim" checked>
+          <div class="variant-preview" style="background: #15202b;"></div>
+          <span class="variant-label">Dim</span>
+        </label>
+        <label class="variant-option">
+          <input type="radio" name="variant" value="dim-light">
+          <div class="variant-preview" style="background: #1a2836;"></div>
+          <span class="variant-label">Dim Light</span>
+        </label>
+        <label class="variant-option">
+          <input type="radio" name="variant" value="dim-dark">
+          <div class="variant-preview" style="background: #101a23;"></div>
+          <span class="variant-label">Dim Dark</span>
+        </label>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Accent Color</h2>
+      <div class="accent-options">
+        <label class="accent-option">
+          <input type="radio" name="accent" value="#1d9bf0" checked>
+          <div class="accent-preview" style="background: #1d9bf0;"></div>
+        </label>
+        <label class="accent-option">
+          <input type="radio" name="accent" value="#7856ff">
+          <div class="accent-preview" style="background: #7856ff;"></div>
+        </label>
+        <label class="accent-option">
+          <input type="radio" name="accent" value="#f91880">
+          <div class="accent-preview" style="background: #f91880;"></div>
+        </label>
+        <label class="accent-option">
+          <input type="radio" name="accent" value="#ff7a00">
+          <div class="accent-preview" style="background: #ff7a00;"></div>
+        </label>
+        <label class="accent-option">
+          <input type="radio" name="accent" value="#00ba7c">
+          <div class="accent-preview" style="background: #00ba7c;"></div>
+        </label>
+        <label class="accent-option">
+          <input type="radio" name="accent" value="#ffd400">
+          <div class="accent-preview" style="background: #ffd400;"></div>
+        </label>
+      </div>
+    </section>
+
+    <section class="section preview-section">
+      <h2 class="section-title">Preview</h2>
+      <div class="preview-card" id="previewCard">
+        <div class="preview-header">
+          <div class="preview-avatar"></div>
+          <div class="preview-names">
+            <span class="preview-name">User Name</span>
+            <span class="preview-handle">@username</span>
+          </div>
+        </div>
+        <p class="preview-text">This is how your tweets will look with the dim theme applied.</p>
+        <div class="preview-actions">
+          <span class="preview-action">Reply</span>
+          <span class="preview-action">Retweet</span>
+          <span class="preview-action accent" id="previewAccent">Like</span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>v1.0.0</p>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,375 @@
+/* Twitter/X Dim Theme - Restores the beloved Dim theme */
+
+:root {
+  /* Theme variant backgrounds (default: Dim) */
+  --dim-bg-primary: #15202b;
+  --dim-bg-secondary: #192734;
+  --dim-bg-tertiary: #22303c;
+  --dim-border: #38444d;
+
+  /* Accent color (default: Blue) */
+  --dim-accent: #1d9bf0;
+  --dim-accent-hover: #1a8cd8;
+
+  /* Text colors */
+  --dim-text-primary: #ffffff;
+  --dim-text-secondary: #8899a4;
+}
+
+/* Only apply theme when active */
+html:not(.dim-theme-active) {
+  /* Theme is disabled - don't apply any styles */
+}
+
+/* Base background overrides */
+html.dim-theme-active,
+html.dim-theme-active body {
+  background-color: var(--dim-bg-primary) !important;
+}
+
+/* Main app container */
+.dim-theme-active #react-root,
+.dim-theme-active [data-testid="primaryColumn"],
+.dim-theme-active main {
+  background-color: var(--dim-bg-primary) !important;
+}
+
+/* Sidebar navigation */
+.dim-theme-active header[role="banner"],
+.dim-theme-active [data-testid="sidebarColumn"],
+.dim-theme-active nav[role="navigation"] {
+  background-color: var(--dim-bg-primary) !important;
+}
+
+/* Tweet cards and timeline items */
+.dim-theme-active [data-testid="tweet"],
+.dim-theme-active [data-testid="tweetDetail"],
+.dim-theme-active article[role="article"] {
+  background-color: var(--dim-bg-primary) !important;
+}
+
+/* Cards, modals, and dropdowns */
+.dim-theme-active [role="dialog"],
+.dim-theme-active [role="menu"],
+.dim-theme-active [data-testid="Dropdown"],
+.dim-theme-active [data-testid="DMDrawer"],
+.dim-theme-active div[data-testid="confirmationSheetDialog"] {
+  background-color: var(--dim-bg-secondary) !important;
+}
+
+/* Compose tweet box */
+.dim-theme-active [data-testid="toolBar"],
+.dim-theme-active [data-testid="tweetTextarea_0_label"],
+.dim-theme-active [data-testid="primaryColumn"] > div > div {
+  background-color: var(--dim-bg-primary) !important;
+}
+
+/* Hover states */
+.dim-theme-active [data-testid="tweet"]:hover,
+.dim-theme-active article[role="article"]:hover {
+  background-color: var(--dim-bg-tertiary) !important;
+}
+
+/* Navigation item hover */
+.dim-theme-active nav a:hover,
+.dim-theme-active [data-testid="AppTabBar_Home_Link"]:hover,
+.dim-theme-active [data-testid="AppTabBar_Explore_Link"]:hover,
+.dim-theme-active [data-testid="AppTabBar_Notifications_Link"]:hover,
+.dim-theme-active [data-testid="AppTabBar_DirectMessage_Link"]:hover {
+  background-color: var(--dim-bg-tertiary) !important;
+}
+
+/* Borders and dividers */
+.dim-theme-active [data-testid="primaryColumn"] > div,
+.dim-theme-active [data-testid="sidebarColumn"] > div,
+.dim-theme-active article[role="article"],
+.dim-theme-active [data-testid="cellInnerDiv"] {
+  border-color: var(--dim-border) !important;
+}
+
+/* Generic border color override */
+.dim-theme-active div[style*="border"] {
+  border-color: var(--dim-border) !important;
+}
+
+/* Input fields */
+.dim-theme-active input,
+.dim-theme-active textarea,
+.dim-theme-active [data-testid="SearchBox_Search_Input"],
+.dim-theme-active [data-testid="tweetTextarea_0"] {
+  background-color: var(--dim-bg-secondary) !important;
+  color: var(--dim-text-primary) !important;
+  border-color: var(--dim-border) !important;
+}
+
+.dim-theme-active input::placeholder,
+.dim-theme-active textarea::placeholder {
+  color: var(--dim-text-secondary) !important;
+}
+
+/* Search box */
+.dim-theme-active [data-testid="SearchBox_Search_Input_Container"],
+.dim-theme-active form[role="search"] > div > div {
+  background-color: var(--dim-bg-secondary) !important;
+}
+
+/* Accent color - Links */
+.dim-theme-active a[href*="/status/"] span,
+.dim-theme-active a[role="link"][href*="@"] {
+  color: var(--dim-accent) !important;
+}
+
+/* Accent color - Primary buttons */
+.dim-theme-active [data-testid="tweetButtonInline"],
+.dim-theme-active [data-testid="SideNav_NewTweet_Button"],
+.dim-theme-active a[href="/compose/tweet"] > div {
+  background-color: var(--dim-accent) !important;
+}
+
+.dim-theme-active [data-testid="tweetButtonInline"]:hover,
+.dim-theme-active [data-testid="SideNav_NewTweet_Button"]:hover {
+  background-color: var(--dim-accent-hover) !important;
+}
+
+/* Accent color - Icons and interactive elements */
+.dim-theme-active [data-testid="like"] svg,
+.dim-theme-active [data-testid="unlike"] svg {
+  color: var(--dim-accent) !important;
+}
+
+/* Text colors */
+.dim-theme-active [data-testid="tweetText"],
+.dim-theme-active [data-testid="UserName"],
+.dim-theme-active span[dir="ltr"] {
+  color: var(--dim-text-primary) !important;
+}
+
+/* Secondary text - timestamps, handles */
+.dim-theme-active time,
+.dim-theme-active [data-testid="UserName"] + span,
+.dim-theme-active a[tabindex="-1"] span {
+  color: var(--dim-text-secondary) !important;
+}
+
+/* Who to follow / Trends sidebar */
+.dim-theme-active [data-testid="sidebarColumn"] section,
+.dim-theme-active [data-testid="sidebarColumn"] aside {
+  background-color: var(--dim-bg-secondary) !important;
+  border-radius: 16px;
+}
+
+/* Sidebar widgets - Subscribe to Premium, Today's News, What's Happening */
+.dim-theme-active [data-testid="sidebarColumn"] > div > div > div > div > div {
+  background-color: transparent !important;
+}
+
+.dim-theme-active [data-testid="sidebarColumn"] > div > div > div > div > div > div[style*="background-color: rgb(255, 255, 255)"],
+.dim-theme-active [data-testid="sidebarColumn"] > div > div > div > div > div > div[style*="background-color: rgb(247"],
+.dim-theme-active [data-testid="sidebarColumn"] div[style*="background-color: rgb(255"],
+.dim-theme-active [data-testid="sidebarColumn"] div[style*="background-color: rgb(247"] {
+  background-color: var(--dim-bg-secondary) !important;
+}
+
+/* All sidebar boxes with rounded corners (typically widgets) */
+.dim-theme-active [data-testid="sidebarColumn"] > div > div > div:not(:first-child) > div > div {
+  background-color: var(--dim-bg-secondary) !important;
+  border-radius: 16px;
+}
+
+/* Premium subscribe box and other promotional widgets */
+.dim-theme-active [data-testid="sidebarColumn"] [data-testid="placementTracking"],
+.dim-theme-active [data-testid="sidebarColumn"] a[href="/i/premium_sign_up"],
+.dim-theme-active [data-testid="sidebarColumn"] a[href*="premium"] {
+  background-color: var(--dim-bg-secondary) !important;
+}
+
+/* Catch-all for sidebar white backgrounds */
+.dim-theme-active [data-testid="sidebarColumn"] div[style*="background"] {
+  background-color: var(--dim-bg-secondary) !important;
+}
+
+/* Sidebar text colors */
+.dim-theme-active [data-testid="sidebarColumn"] span,
+.dim-theme-active [data-testid="sidebarColumn"] h2,
+.dim-theme-active [data-testid="sidebarColumn"] div[dir="ltr"] {
+  color: var(--dim-text-primary) !important;
+}
+
+/* Sidebar secondary text */
+.dim-theme-active [data-testid="sidebarColumn"] span[style*="color: rgb(83, 100, 113)"],
+.dim-theme-active [data-testid="sidebarColumn"] span[style*="color: rgb(113, 118, 123)"] {
+  color: var(--dim-text-secondary) !important;
+}
+
+/* Force override any white/light backgrounds in sidebar */
+.dim-theme-active [data-testid="sidebarColumn"] * {
+  --background-color: var(--dim-bg-secondary) !important;
+}
+
+/* Search box in sidebar */
+.dim-theme-active [data-testid="sidebarColumn"] form[role="search"],
+.dim-theme-active [data-testid="sidebarColumn"] form[role="search"] > div,
+.dim-theme-active [data-testid="sidebarColumn"] form[role="search"] > div > div {
+  background-color: var(--dim-bg-secondary) !important;
+}
+
+/* Trends and recommendations */
+.dim-theme-active [data-testid="trend"],
+.dim-theme-active [data-testid="UserCell"] {
+  background-color: transparent !important;
+}
+
+.dim-theme-active [data-testid="trend"]:hover,
+.dim-theme-active [data-testid="UserCell"]:hover {
+  background-color: var(--dim-bg-tertiary) !important;
+}
+
+/* Tooltips */
+.dim-theme-active [role="tooltip"] {
+  background-color: var(--dim-bg-secondary) !important;
+  color: var(--dim-text-primary) !important;
+}
+
+/* Scrollbar styling */
+.dim-theme-active ::-webkit-scrollbar {
+  width: 12px;
+}
+
+.dim-theme-active ::-webkit-scrollbar-track {
+  background: var(--dim-bg-primary);
+}
+
+.dim-theme-active ::-webkit-scrollbar-thumb {
+  background-color: var(--dim-border);
+  border-radius: 6px;
+  border: 3px solid var(--dim-bg-primary);
+}
+
+.dim-theme-active ::-webkit-scrollbar-thumb:hover {
+  background-color: var(--dim-text-secondary);
+}
+
+/* Profile header */
+.dim-theme-active [data-testid="primaryColumn"] > div > div:first-child {
+  background-color: var(--dim-bg-primary) !important;
+}
+
+/* Tab bar (For You / Following) */
+.dim-theme-active [role="tablist"] {
+  background-color: var(--dim-bg-primary) !important;
+  border-color: var(--dim-border) !important;
+}
+
+.dim-theme-active [role="tab"] {
+  background-color: transparent !important;
+}
+
+.dim-theme-active [role="tab"]:hover {
+  background-color: var(--dim-bg-tertiary) !important;
+}
+
+.dim-theme-active [role="tab"][aria-selected="true"] {
+  border-bottom-color: var(--dim-accent) !important;
+}
+
+/* Notifications */
+.dim-theme-active [data-testid="notification"] {
+  background-color: var(--dim-bg-primary) !important;
+  border-color: var(--dim-border) !important;
+}
+
+/* Messages / DMs */
+.dim-theme-active [data-testid="DmScrollerContainer"],
+.dim-theme-active [data-testid="DMDrawer"] {
+  background-color: var(--dim-bg-primary) !important;
+}
+
+.dim-theme-active [data-testid="conversation"],
+.dim-theme-active [data-testid="messageEntry"] {
+  background-color: var(--dim-bg-secondary) !important;
+}
+
+/* Settings pages */
+.dim-theme-active [data-testid="settingsHeaderTitle"],
+.dim-theme-active section[role="region"] {
+  background-color: var(--dim-bg-primary) !important;
+}
+
+/* Lists */
+.dim-theme-active [data-testid="list"],
+.dim-theme-active [data-testid="listItem"] {
+  background-color: var(--dim-bg-primary) !important;
+}
+
+/* Quote tweets */
+.dim-theme-active [data-testid="quoteTweet"] {
+  background-color: var(--dim-bg-secondary) !important;
+  border-color: var(--dim-border) !important;
+}
+
+/* Media upload area */
+.dim-theme-active [data-testid="attachments"] {
+  background-color: var(--dim-bg-secondary) !important;
+}
+
+/* Loading spinner area */
+.dim-theme-active [data-testid="cellInnerDiv"] > div {
+  background-color: var(--dim-bg-primary) !important;
+}
+
+/* Blue checkmarks and verified badges should keep original color */
+.dim-theme-active svg[data-testid="icon-verified"] {
+  color: var(--dim-accent) !important;
+}
+
+/* Follow button outline */
+.dim-theme-active [data-testid="placementTracking"] [role="button"] {
+  border-color: var(--dim-border) !important;
+}
+
+/* Emoji picker */
+.dim-theme-active [data-testid="emojiPicker"] {
+  background-color: var(--dim-bg-secondary) !important;
+}
+
+/* Backdrop for modals */
+.dim-theme-active [data-testid="sheetDialog"]::backdrop,
+.dim-theme-active #layers > div:first-child {
+  background-color: rgba(21, 32, 43, 0.7) !important;
+}
+
+/* Login/Logged out state */
+.dim-theme-active [data-testid="loginButton"],
+.dim-theme-active [data-testid="signupButton"] {
+  background-color: var(--dim-accent) !important;
+}
+
+/* Override Twitter's dark mode to use our colors */
+.dim-theme-active [data-color-scheme="dark"] {
+  --background-color: var(--dim-bg-primary) !important;
+  --secondary-background-color: var(--dim-bg-secondary) !important;
+}
+
+/* Override inline white/light backgrounds globally */
+.dim-theme-active div[style*="background-color: rgb(255, 255, 255)"],
+.dim-theme-active div[style*="background-color: rgb(247, 249, 249)"],
+.dim-theme-active div[style*="background-color: rgb(239, 243, 244)"],
+.dim-theme-active div[style*="background-color: white"],
+.dim-theme-active div[style*="background: rgb(255, 255, 255)"],
+.dim-theme-active div[style*="background: rgb(247, 249, 249)"],
+.dim-theme-active div[style*="background: white"] {
+  background-color: var(--dim-bg-secondary) !important;
+}
+
+/* Override dark text colors that don't contrast well */
+.dim-theme-active span[style*="color: rgb(15, 20, 25)"],
+.dim-theme-active span[style*="color: rgb(83, 100, 113)"],
+.dim-theme-active div[style*="color: rgb(15, 20, 25)"],
+.dim-theme-active div[style*="color: rgb(83, 100, 113)"] {
+  color: var(--dim-text-primary) !important;
+}
+
+.dim-theme-active span[style*="color: rgb(113, 118, 123)"],
+.dim-theme-active div[style*="color: rgb(113, 118, 123)"] {
+  color: var(--dim-text-secondary) !important;
+}
